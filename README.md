@@ -7,41 +7,6 @@ isolates 3-star ("neutral") reviews instead of forcing them into a binary
 label. Class imbalance (about 84% positive vs 16% negative) is handled by
 undersampling the majority class in the training split only.
 
-
-## Project structure
-
-```
-.
-├── data/                     raw Reviews.csv goes here (not committed)
-├── outputs/                  generated at runtime (not committed)
-│   ├── checkpoints/          cached intermediate results (cleaned text)
-│   ├── models/                saved model artifacts (lr.pkl, tfidf.pkl, ...)
-│   └── plots/                 the 11 figures used in the report
-├── notebooks/
-│   └── sentiment_analysis.ipynb   original exploratory notebook
-├── report/
-│   ├── final_report_ieee.tex      IEEE-format write-up
-│   └── plots/                      figures embedded in the report
-├── src/sentiment/             the pipeline, as reusable modules
-│   ├── config.py              all paths and hyperparameters
-│   ├── data.py                 load raw CSV, dedup, label construction
-│   ├── preprocessing.py        text cleaning + caching (with the index-
-│   │                            alignment bug fix described below)
-│   ├── splitting.py            train/val/test split + undersampling
-│   ├── features.py             TF-IDF vectorizer + Keras tokenizer
-│   ├── models.py               Logistic Regression + TextCNN
-│   ├── ensemble.py             weighted soft voting
-│   ├── hierarchical.py         Stage 2 neutral detector
-│   ├── evaluation.py           threshold search + shared metrics
-│   ├── interpretability.py     LIME + SHAP
-│   └── visualization.py        all 11 report figures
-├── scripts/
-│   ├── run_pipeline.py          end-to-end training + evaluation
-│   └── predict.py                inference on new text using saved artifacts
-├── requirements.txt
-└── .gitignore
-```
-
 ## Setup
 
 ```bash
