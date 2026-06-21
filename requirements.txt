@@ -1,0 +1,13 @@
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.2
+tensorflow>=2.15
+nltk>=3.8
+beautifulsoup4>=4.11
+tqdm>=4.65
+matplotlib>=3.6
+seaborn>=0.12
+wordcloud>=1.9
+lime>=0.2.0.1
+shap>=0.44
