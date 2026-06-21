@@ -114,7 +114,3 @@ Macro-F1 on the remaining reviews from 0.890 to 0.900. Full discussion,
 ablations, and interpretability analysis (LIME, SHAP, Logistic Regression
 coefficients) are in the report.
 
-## License
-
-No license file is included yet; add one (for example MIT) before treating
-this as open source.
